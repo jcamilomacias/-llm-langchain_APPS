@@ -96,16 +96,9 @@ El sitio se despliega automáticamente mediante GitHub Actions hacia GitHub Page
 
 ---
 
-## 🎓 Público Objetivo
 
-- Estudiantes de M.Sc en Data Science / AI
-- Desarrolladores interesados en GenAI
-- Ingenieros que desean implementar RAG y agentes
-- Profesores que buscan material estructurado
 
----
-
-## 📌 Características Diferenciales
+## 📌 Características 
 
 ✔ Arquitecturas explicadas con claridad  
 ✔ Ejemplos prácticos reproducibles  
