@@ -1,51 +1,127 @@
+
 # Desarrollo de Aplicaciones con LLM y LangChain
 
-Repositorio del sitio de documentación para el curso *Desarrollo de Aplicaciones con LLM y LangChain*, construido con MkDocs y el tema Material.
+Repositorio oficial del curso práctico **Desarrollo de Aplicaciones con Large Language Models (LLMs)** utilizando **LangChain** y herramientas modernas del ecosistema de Generative AI.
 
-El sitio desplegado está disponible en: **https://jcphysica5.github.io/llm-langchain-apps/**
+Este proyecto contiene documentación estructurada, ejemplos aplicados y arquitecturas reproducibles para construir aplicaciones reales basadas en LLMs.
+
+🔗 Sitio desplegado:
+https://jcamilomacias.github.io/-llm-langchain_APPS/
 
 ---
 
-## Requisitos previos
+## 🎯 Objetivos
 
-- [Miniconda](https://docs.conda.io/en/latest/miniconda.html) o [Anaconda](https://www.anaconda.com/products/distribution)
-- Terminal o interfaz de línea de comandos
+Este repositorio demuestra cómo diseñar, implementar y desplegar aplicaciones modernas con LLMs, incluyendo:
 
-## Instalación y uso local
+- Arquitecturas RAG (Retrieval-Augmented Generation)
+- Integración con bases de datos vectoriales
+- Construcción de agentes con herramientas
+- Manejo de embeddings y pipelines LLM
+- Diseño reproducible de proyectos GenAI
+- Buenas prácticas de documentación técnica
 
-### 1. Clonar el repositorio
+Enfoque práctico y orientado a ingeniería.
 
-```bash
-git clone git@github.com:jcphysica5/llm-langchain-apps.git
-cd llm-langchain-apps
-```
+---
 
-### 2. Crear el entorno Conda
+## 🧠 Contenidos Principales
 
-```bash
+- Introducción a LLMs y LangChain
+- Arquitecturas RAG paso a paso
+- Embeddings y recuperación semántica
+- Agentes con herramientas externas
+- Ejemplos de aplicaciones ejecutables
+- Flujo de desarrollo con Conda + MkDocs
+- Deploy automatizado con GitHub Actions
+
+---
+
+## 🏗 Arquitectura General
+
+### RAG Pipeline
+
+User Query
+    ↓
+Retriever (Vector Store)
+    ↓
+Context Augmentation
+    ↓
+LLM (LangChain Pipeline)
+    ↓
+Response
+
+### Agent Workflow
+
+User Input
+    ↓
+LLM Agent
+    ↓
+Tool Selection
+    ↓
+External Tool Execution
+    ↓
+Final Response
+
+---
+
+## ⚙️ Stack Tecnológico
+
+- Python
+- LangChain
+- OpenAI / LLM APIs
+- Embeddings
+- Vector Databases
+- MkDocs
+- GitHub Actions (CI/CD)
+- Conda
+
+---
+
+## 🚀 Instalación Local
+
+git clone https://github.com/jcamilomacias/-llm-langchain_APPS.git
+cd -llm-langchain_APPS
+
 conda env create -f environment.yml
-```
+conda activate llm-langchain-apps
 
-### 3. Activar el entorno
-
-```bash
-conda activate llm-langchain
-```
-
-### 4. Servir el sitio localmente
-
-```bash
 mkdocs serve
-```
 
-Abre `http://127.0.0.1:8000` en tu navegador. El sitio se recarga automáticamente al guardar cambios.
+---
 
-### 5. Generar los archivos estáticos (opcional)
+## 🌍 Despliegue
 
-```bash
-mkdocs build
-```
+El sitio se despliega automáticamente mediante GitHub Actions hacia GitHub Pages.
 
-## Despliegue
+---
 
-El despliegue se realiza automáticamente mediante GitHub Actions al hacer push a la rama `main`. El workflow se encuentra en `.github/workflows/deploy.yml`.
+## 🎓 Público Objetivo
+
+- Estudiantes de M.Sc en Data Science / AI
+- Desarrolladores interesados en GenAI
+- Ingenieros que desean implementar RAG y agentes
+- Profesores que buscan material estructurado
+
+---
+
+## 📌 Características Diferenciales
+
+✔ Arquitecturas explicadas con claridad  
+✔ Ejemplos prácticos reproducibles  
+✔ Documentación profesional  
+✔ Integración moderna del ecosistema LLM  
+✔ Enfoque aplicado  
+
+---
+
+## 📄 Licencia
+
+MIT License
+
+---
+
+## 🤝 Contribuciones
+
+Contribuciones bienvenidas mediante Issues o Pull Requests.
+
